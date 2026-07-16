@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "Additon"
+echo "Add Numbers"
 echo "Subtraction"
 echo "Multiplication"
 echo Division"
