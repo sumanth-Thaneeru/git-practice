@@ -2,4 +2,5 @@
 echo "Add Numbers"
 echo "Subtraction"
 echo "Multiplication"
-echo Division"
+echo "Division"
+echo "Modulo"
